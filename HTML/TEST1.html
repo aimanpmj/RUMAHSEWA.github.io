@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUMAH SEWA</title>
+    <meta name="description" content="RUMAH SEWA — Pilih nama anda dan lihat maklumat. Halaman statik mudah untuk kongsi dengan rakan."> 
+    <!-- Google Search Console verification (added by request) -->
+    <meta name="google-site-verification" content="zLWGjxgxIfTpqE-Dk9PrAYY55NSvdsIFcYXQ0EhuQR0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .nav-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            text-align: left;
+            font-size: 1.1em;
+            color: #333;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .nav-button:hover {
+            background-color: #e9ecef;
+        }
+        h1 {
+            color: #333;
+            font-size: 2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #dee2e6;
+        }
+        .icon {
+            margin-right: 10px;
+            color: #6c757d;
+        }
+        .divider {
+            height: 1px;
+            background-color: #dee2e6;
+            margin: 15px 0;
+        }
+        .info-box {
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-left: 4px solid #6c757d;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>RUMAH SEWA</h1>
+        
+        <button class="nav-button" onclick="goToPage(1)">
+            <span class="icon">▶</span> AJIM
+        </button>
+
+        <button class="nav-button" onclick="goToPage(2)">
+            <span class="icon">▶</span> NAIM
+        </button>
+
+        <button class="nav-button" onclick="goToPage(3)">
+            <span class="icon">▶</span> NYA
+        </button>
+
+        <button class="nav-button" onclick="goToPage(4)">
+            <span class="icon">▶</span> MANG
+        </button>
+
+        <button class="nav-button" onclick="goToPage(5)">
+            <span class="icon">▶</span> YEN
+        </button>
+
+        <button class="nav-button" onclick="goToPage(6)">
+            <span class="icon">▶</span> LAN
+        </button>
+
+        <button class="nav-button" onclick="goToPage(7)">
+            <span class="icon">▶</span> AIMAN
+        </button>
+
+        <!-- External link to Google: use full https:// URL and an anchor so it's reliable on mobile -->
+        <a class="nav-button" href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+            <span class="icon">🌐</span> BUKA GOOGLE
+        </a>
+
+        <div class="divider"></div>
+
+        <div class="info-box">
+            PILIH NAMA MASING MASING
+        </div>
+    </div>
+
+    <script>
+        function goToPage(number) {
+            window.location.href = `page${number}.html`;
+        }
+
+        // Listen for keyboard events
+        document.addEventListener('keydown', (event) => {
+            const num = parseInt(event.key);
+            if (num >= 1 && num <= 7) {
+                goToPage(num);
+            }
+        });
+
+        // Add click events to love quotes
+        const quotes = document.querySelectorAll('.love-quote:not(.special-message)');
+        quotes.forEach((quote, TEST1) => {
+            quote.addEventListener('click', () => {
+                goToPage(TEST1 + 1);
+            });
+        });
+    </script>
+</body>
+</html>

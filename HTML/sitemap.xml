@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace example.org with your final domain after publishing (or leave as relative URLs if uncertain) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://rumahsewa.netlify.app/TEST1.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page1.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page2.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page3.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page4.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page5.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page6.html</loc>
+  </url>
+  <url>
+    <loc>https://rumahsewa.netlify.app/page7.html</loc>
+  </url>
+</urlset>

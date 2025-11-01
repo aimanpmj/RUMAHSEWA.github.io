@@ -1,0 +1,9 @@
+# Allow all crawlers to access the site
+User-agent: *
+Allow: /
+
+# Sitemap for the current Netlify Drop (temporary)
+Sitemap: https://rumahsewa.netlify.app/sitemap.xml
+
+# Site is deployed at https://rumahsewa.netlify.app
+# Ensure Access control is set to Public in Netlify site settings so search engines can crawl the site.
